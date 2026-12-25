@@ -1,0 +1,125 @@
+import type { ThemeId } from '../../types/print';
+
+export interface IllustrationPalette {
+  isInkSaver: boolean;
+  ink: string;
+  white: string;
+  cream: string;
+  red: string;
+  redLight: string;
+  orange: string;
+  orangeLight: string;
+  yellow: string;
+  yellowLight: string;
+  green: string;
+  greenLight: string;
+  blue: string;
+  blueLight: string;
+  purple: string;
+  purpleLight: string;
+  pink: string;
+  pinkLight: string;
+  brown: string;
+  brownLight: string;
+  gray: string;
+  grayLight: string;
+}
+
+export const ILLUSTRATION_PALETTES: Record<ThemeId, IllustrationPalette> = {
+  'ink-saver': {
+    isInkSaver: true,
+    ink: '#1E293B',
+    white: '#FFFFFF',
+    cream: '#FFFFFF',
+    red: '#E2E8F0',
+    redLight: '#F8FAFC',
+    orange: '#E5E7EB',
+    orangeLight: '#F8FAFC',
+    yellow: '#F1F5F9',
+    yellowLight: '#FFFFFF',
+    green: '#E2E8F0',
+    greenLight: '#F8FAFC',
+    blue: '#E2E8F0',
+    blueLight: '#F8FAFC',
+    purple: '#E5E7EB',
+    purpleLight: '#F8FAFC',
+    pink: '#F1F5F9',
+    pinkLight: '#FFFFFF',
+    brown: '#CBD5E1',
+    brownLight: '#F1F5F9',
+    gray: '#CBD5E1',
+    grayLight: '#F8FAFC',
+  },
+  'pastel-classroom': {
+    isInkSaver: false,
+    ink: '#3F3D3C',
+    white: '#FFFFFF',
+    cream: '#FFF9F0',
+    red: '#EC6D64',
+    redLight: '#FAD2CE',
+    orange: '#F4A261',
+    orangeLight: '#FCE0C5',
+    yellow: '#F5D36C',
+    yellowLight: '#FDF1C7',
+    green: '#7BC47F',
+    greenLight: '#CDEBD0',
+    blue: '#7BB6E6',
+    blueLight: '#CFE6F8',
+    purple: '#B393DC',
+    purpleLight: '#E5D8F5',
+    pink: '#F2A3B8',
+    pinkLight: '#FBDCE4',
+    brown: '#B07D5B',
+    brownLight: '#E3C7B0',
+    gray: '#B6BDC6',
+    grayLight: '#E6EAEF',
+  },
+  'warm-montessori': {
+    isInkSaver: false,
+    ink: '#3A2D25',
+    white: '#FDFBF7',
+    cream: '#F4ECE1',
+    red: '#C86D51',
+    redLight: '#EBC9BC',
+    orange: '#D88E56',
+    orangeLight: '#F0D5BE',
+    yellow: '#DAB15B',
+    yellowLight: '#F2E2BC',
+    green: '#7C9A76',
+    greenLight: '#CEDCC9',
+    blue: '#6D8EA6',
+    blueLight: '#C7D8E4',
+    purple: '#9B768B',
+    purpleLight: '#DECED8',
+    pink: '#D79A98',
+    pinkLight: '#F0D5D4',
+    brown: '#8D664B',
+    brownLight: '#D8C1AE',
+    gray: '#9E968E',
+    grayLight: '#E3DDD6',
+  },
+  'primary-bright': {
+    isInkSaver: false,
+    ink: '#1E293B',
+    white: '#FFFFFF',
+    cream: '#FFFDF5',
+    red: '#E03E36',
+    redLight: '#FBCBC8',
+    orange: '#F28524',
+    orangeLight: '#FDDCB8',
+    yellow: '#F4C427',
+    yellowLight: '#FEF0B5',
+    green: '#39A957',
+    greenLight: '#C5ECCE',
+    blue: '#2D72D9',
+    blueLight: '#C7DDFB',
+    purple: '#8A56D6',
+    purpleLight: '#DFCEFA',
+    pink: '#EC6398',
+    pinkLight: '#FAD0E1',
+    brown: '#9C623B',
+    brownLight: '#DFBEAA',
+    gray: '#94A3B8',
+    grayLight: '#E2E8F0',
+  },
+};
