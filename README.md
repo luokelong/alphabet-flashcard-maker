@@ -1,5 +1,8 @@
 # Alphabet Flashcard Maker
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
+
 > Customize words, letter case, card grid & print themes
 
 Create crisp, print-ready A–Z alphabet flashcards in seconds right from your browser—no design software required. **Alphabet Flashcard Maker** lets parents, preschool teachers, and homeschool educators choose between two illustrated vocabulary words for every letter, customize primary handwriting guidelines and letter case, arrange 4, 6, or 9 cards per sheet, switch between US Letter and A4 paper sizes, and export a 100% vector PDF for sharp home or print-shop printing.
